@@ -17,6 +17,13 @@
 
 전시 데모 영상 `Chuon_PV_v2_master.mp4`의 00:18.5, 00:37.5, 00:56, 01:10에서 발췌함. [데모 기능과 진행 순서](Docs/PV_Features.md)
 
+## 전시 데모 플레이 영상
+
+[![Type-D 보스전 실제 플레이 미리보기. 클릭하면 전체 PV를 재생함.](Docs/Media/demo-boss-preview.webp)](https://cdn.jsdelivr.net/gh/JJih129/chuon-test@main/Docs/Media/CHUON-PV.mp4)
+
+[▶ 소리와 함께 전체 PV 재생 · 1분 32초](https://cdn.jsdelivr.net/gh/JJih129/chuon-test@main/Docs/Media/CHUON-PV.mp4)  
+00:18 도시 침투 훈련 · 00:37 본사 로비 · 00:56 Type-D 보스전 · 01:10 궁극기
+
 ## 한 판의 흐름
 
 1. **침투 훈련** — 골목과 검문소를 통과하며 이동과 잠입을 익힙니다. 실패한 구간에서는 재동기화해 다시 시도합니다.
