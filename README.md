@@ -1,13 +1,15 @@
-# CHUON · 추온
+# 추온 | CHUON
 
-**제가 처음 직접 만든 소울라이크 액션 게임입니다.** 플레이어는 침투 훈련을 거쳐 츠카사 본사에 진입하고, 지하 격납고에서 보스 Type-D와 맞붙습니다. 적이 보내는 공격 신호를 읽고 패링과 회피를 선택하는 전투가 중심입니다.
+처음 직접 만든 Unity 소울라이크 액션 게임임. 시설에 침투해 보스 Type-D의 공격 전조를 읽고, 패링과 회피로 반격 기회를 만드는 전투를 구현함. 개발 중 보스가 일어나지 않거나 공격 모션과 실제 타격 시점이 어긋나는 문제를 살펴보면서 게임 QA에 관심을 갖게 됐음.
 
-**Unity 2022.3.62f3 · C# · Windows PC**  
-[전투 QA 테스트 케이스 7건](https://github.com/JJih129/JJih129/blob/main/qa/chuon.md) · [데모 기능 및 흐름](Docs/PV_Features.md) · [보스 전투 플레이테스트 체크리스트](Docs/BossCombat/BossCombatPlaytestChecklist.md)
+**손지훈 · Unity 2022.3.62f3 · C# · Windows PC**  
+[보스 기상 오류 수정 기록](https://github.com/JJih129/chuon-test/commit/872760c8eaf0b9babc35ea2f80aa0acc7a7dc729) · [전투 QA 사례 발췌](https://github.com/JJih129/JJih129/blob/main/qa/chuon.md) · [보스 플레이테스트 체크리스트](Docs/BossCombat/BossCombatPlaytestChecklist.md)
 
-| 초기 프로토타입 · 캐릭터 및 카메라 거리 확인 | 초기 프로토타입 · 공중 동작 확인 |
-|:---:|:---:|
-| ![시설 바닥에서 무기를 든 두 캐릭터를 바라보는 개발 화면](Docs/Media/encounter.jpg) | ![시설 벽 앞에서 공중 동작을 재생한 개발 화면](Docs/Media/airborne.jpg) |
+## 초기 프로토타입 플레이 화면
+
+| 게이트 앞에서 확인한 이동 공간과 카메라 거리 | 두 캐릭터가 접근한 전투 구도 | 공중 동작 중 캐릭터 자세 |
+|:---:|:---:|:---:|
+| ![캐릭터 뒤에서 시설 게이트를 바라본 실제 개발 화면](Docs/Media/prototype-gate.png) | ![시설 바닥에서 두 캐릭터가 접근한 화면](Docs/Media/encounter.jpg) | ![시설 벽 앞에서 공중 동작을 재생한 화면](Docs/Media/airborne.jpg) |
 
 ## 한 판의 흐름
 
@@ -31,4 +33,4 @@
 
 Unity Hub에서 저장소 루트를 **2022.3.62f3**으로 열고 [TeamLogoScene](Assets/Scenes/TeamLogoScene.unity)에서 Play를 누르면 타이틀부터 시작합니다. [프로젝트 구조](Docs/Project_Structure.md)에서 씬과 주요 폴더를 확인할 수 있습니다.
 
-에셋 재배치 당시 검수 기록에는 빌드 씬 6개의 누락 참조 0건, 튜토리얼 검사 18/18, 예외 0건이 남아 있습니다. 위 포트폴리오의 7개 케이스는 별도로 설계한 검증 항목이며 실행 상태는 각 문서에 표시했습니다. [해당 검수 기록](https://github.com/JJih129/chuon-test/commit/7754f1ae71c0c91b2c4ba4205fb05e1edacad521) · [릴리스 점검 문서](Docs/Release_Readiness.md)
+에셋 재배치 당시 검수 기록에는 빌드 씬 6개의 누락 참조 0건, 튜토리얼 검사 18/18, 예외 0건이 남아 있습니다. 이 수치는 당시 검수 기록임. 지원용 엑셀에는 별도로 설계한 12개 시스템 104건을 미실행 상태로 기록함. [해당 검수 기록](https://github.com/JJih129/chuon-test/commit/7754f1ae71c0c91b2c4ba4205fb05e1edacad521) · [릴리스 점검 문서](Docs/Release_Readiness.md)
