@@ -5,11 +5,17 @@
 **손지훈 · Unity 2022.3.62f3 · C# · Windows PC**  
 [보스 기상 오류 수정 기록](https://github.com/JJih129/chuon-test/commit/872760c8eaf0b9babc35ea2f80aa0acc7a7dc729) · [전투 QA 사례 발췌](https://github.com/JJih129/JJih129/blob/main/qa/chuon.md) · [보스 플레이테스트 체크리스트](Docs/BossCombat/BossCombatPlaytestChecklist.md)
 
-## 초기 프로토타입 플레이 화면
+## 전시 데모 플레이 화면
 
-| 게이트 앞에서 확인한 이동 공간과 카메라 거리 | 두 캐릭터가 접근한 전투 구도 | 공중 동작 중 캐릭터 자세 |
+![도시의 고층 건물 사이에서 스캔 구역을 바라보는 추온과 침투 훈련 HUD](Docs/Media/demo-infiltration.jpg)
+
+**VR 침투 리허설** · 본사에 진입하기 전, 도시 검문 구역에서 이동과 전투 조작을 익힘.
+
+| 츠카사 본사 로비 | 지하 격납고의 Type-D | 궁극기 · 위상단절검 |
 |:---:|:---:|:---:|
-| ![캐릭터 뒤에서 시설 게이트를 바라본 실제 개발 화면](Docs/Media/prototype-gate.png) | ![시설 바닥에서 두 캐릭터가 접근한 화면](Docs/Media/encounter.jpg) | ![시설 벽 앞에서 공중 동작을 재생한 화면](Docs/Media/airborne.jpg) |
+| ![츠카사 표식이 있는 로비와 안내 데스크](Docs/Media/demo-lobby.jpg) | ![격납고에서 Type-D와 대치하는 추온과 보스 체력 HUD](Docs/Media/demo-boss.jpg) | ![흑백으로 전환된 격납고에서 펼쳐지는 검격](Docs/Media/demo-ultimate.jpg) |
+
+전시 데모 영상 `Chuon_PV_v2_master.mp4`의 00:18.5, 00:37.5, 00:56, 01:10에서 발췌함. [데모 기능과 진행 순서](Docs/PV_Features.md)
 
 ## 한 판의 흐름
 
